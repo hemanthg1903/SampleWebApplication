@@ -69,7 +69,7 @@
 
       <p>
         A clean and simple Java-based web application deployed on
-        <strong>Apache Tomcat using Webhooks and jenkins Triggers</strong>
+        <strong>Apache Tomcat using Webhooks and jenkins</strong>
       </p>
 
       <div class="info">
