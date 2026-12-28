@@ -69,7 +69,7 @@
 
       <p>
         A clean and simple Java-based web application deployed on
-        <strong>Apache Tomcat using Webhooks and jenkins and stores war in jfrog artifactory and download and deploy</strong>
+        <strong>Apache Tomcat using Webhooks and jenkins and stores war in jfrog artifactory and download and deploy to tomcat</strong>
       </p>
 
       <div class="info">
